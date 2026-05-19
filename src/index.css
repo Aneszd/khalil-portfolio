@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --navy-950: #050D1A;
+    --navy-900: #0A192F;
+    --navy-800: #0F2540;
+    --navy-700: #163354;
+    --navy-600: #1E4A7A;
+    --cyan-bright: #38BDF8;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply font-ui;
+    background: #020614;
+    color: #ffffff;
+    overflow-x: hidden;
+  }
+
+  /* Fluid typography scale */
+  h1 { @apply font-display; }
+  h2 { @apply font-display; }
+  h3 { @apply font-display; }
+}
+
+@layer utilities {
+  /* Curved bottom edge for the hero */
+  .clip-curve-bottom {
+    clip-path: ellipse(110% 100% at 50% 0%);
+  }
+
+  /* SVG curve overlay */
+  .curve-bottom::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 120px;
+    background: white;
+    clip-path: ellipse(55% 100% at 50% 100%);
+    pointer-events: none;
+  }
+
+  /* Editorial text glow */
+  .text-glow-cyan {
+    text-shadow: 0 0 40px rgba(56, 189, 248, 0.4);
+  }
+
+  /* Blue border glow for featured card */
+  .card-glow-blue {
+    box-shadow:
+      0 0 0 1px rgba(56, 189, 248, 0.3),
+      0 0 30px rgba(56, 189, 248, 0.15),
+      0 25px 60px rgba(5, 13, 26, 0.2);
+  }
+
+  .card-glow-blue:hover {
+    box-shadow:
+      0 0 0 1px rgba(56, 189, 248, 0.5),
+      0 0 50px rgba(56, 189, 248, 0.2),
+      0 30px 80px rgba(5, 13, 26, 0.25);
+  }
+
+  /* Noise texture overlay */
+  .noise-overlay {
+    position: relative;
+  }
+  .noise-overlay::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    border-radius: inherit;
+    opacity: 0.035;
+  }
+
+  /* Respect reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    *, ::before, ::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
