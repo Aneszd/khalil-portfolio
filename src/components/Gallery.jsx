@@ -9,7 +9,7 @@ const PHOTOS = [
     category: 'Solo Portraits',
     label: 'Golden Hour Portrait',
     span: 'row-span-2',
-    image: "/assets/id1.jpg",
+    image: "/assets/DSC00638.jpg",
 
   },
   {
@@ -17,35 +17,35 @@ const PHOTOS = [
     category: 'Cinematic Moments',
     label: 'Ceremony Walk',
     span: '',
-    image: "/assets/id2.jpg",
+    image: "/assets/id5.JPG",
   },
   {
     id: 3,
     category: 'Solo Portraits',
     label: 'Cap & Gown',
     span: '',
-    image: "/assets/id3.jpg",
+    image: "/assets/IMG_5094.JPEG",
   },
   {
     id: 4,
     category: 'Cinematic Moments',
     label: 'Diploma Moment',
     span: 'row-span-2',
-    image: "/assets/id4.JPG",
+    image: "/assets/IMG_5095.JPEG",
   },
   {
     id: 5,
     category: 'Solo Portraits',
     label: 'Editorial Frame',
     span: '',
-    image: "/assets/id5.JPG",
+    image: "/assets/id1.jpg",
   },
   {
     id: 6,
     category: 'Cinematic Moments',
     label: 'Cinematic Still',
     span: '',
-    image: "/assets/id6.JPG",
+    image: "/assets/DSC08122.jpg",
   },
 ]
 
