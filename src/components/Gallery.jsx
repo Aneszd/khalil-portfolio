@@ -16,14 +16,14 @@ const PHOTOS = [
     id: 2,
     category: 'Cinematic Moments',
     label: 'Ceremony Walk',
-    span: '',
+    span: 'row-span-2',
     image: "/assets/id5.JPG",
   },
   {
     id: 3,
     category: 'Solo Portraits',
     label: 'Cap & Gown',
-    span: '',
+    span: 'row-span-2',
     image: "/assets/IMG_5094.JPEG",
   },
   {
@@ -37,14 +37,14 @@ const PHOTOS = [
     id: 5,
     category: 'Solo Portraits',
     label: 'Editorial Frame',
-    span: '',
+    span: 'row-span-2',
     image: "/assets/id1.jpg",
   },
   {
     id: 6,
     category: 'Cinematic Moments',
     label: 'Cinematic Still',
-    span: '',
+    span: 'row-span-2',
     image: "/assets/DSC08122.jpg",
   },
 ]
